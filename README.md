@@ -4,7 +4,7 @@ Personal portfolio website for Ali Ghafoor, a Digital Marketing Specialist focus
 
 ## Live Website
 
-https://yalmazsultan391.github.io/ali-ghafoor-portfolio/
+https://muhammadali7139.github.io/ali-ghafoor-portfolio/
 
 ## About
 
